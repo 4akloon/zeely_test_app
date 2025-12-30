@@ -1,0 +1,53 @@
+{
+    "@@types": {
+        "dateFormatter": "DateFormat('MM/dd/yyyy')"
+    },
+    "common": {
+        "save": "Save",
+        "cancel": "Cancel"
+    },
+    "home": {
+        "title": "Home",
+        "goToAvatars": "Go to avatars"
+    },
+    "theme": {
+        "title": "Theme",
+        "values": {
+            "light": "Light",
+            "dark": "Dark",
+            "system": "System"
+        }
+    },
+    "avatars": {
+        "title": "All avatars",
+        "noAvatars": "No avatars found",
+        "noAvatarsWithFilters": "Nothing was found using these filters",
+        "clearFilters": "Clear filters"
+    },
+    "gender": {
+        "title": "Gender",
+        "values": {
+            "man": "Man",
+            "woman": "Woman"
+        }
+    },
+    "age": {
+        "title": "Age",
+        "values": {
+            "youngAdults": "Young adults",
+            "adults": "Adults",
+            "middleAgedAdults": "Middle-aged adults",
+            "olderAdults": "Older adults"
+        }
+    },
+    "pose": {
+        "title": "Pose",
+        "values": {
+            "standing": "Standing",
+            "sitting": "Sitting",
+            "selfie": "Selfie",
+            "carSelfie": "Car selfie",
+            "walking": "Walking"
+        }
+    }
+}

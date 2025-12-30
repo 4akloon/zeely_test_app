@@ -1,0 +1,110 @@
+name: zeely_test_app
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Go router
+  go_router: ^17.0.1
+
+  # State management
+  provider: ^6.1.5
+
+  # Localization
+  flutter_localizations:
+    sdk: flutter
+  slang: ^4.11.1
+  slang_flutter: ^4.11.0
+
+  # UI
+  flutter_svg: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  build_runner: ^2.10.4
+
+  go_router_builder: ^4.1.3
+
+  flutter_gen_runner: ^5.12.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/icons/
+    - assets/images/
+
+  fonts:
+    - family: ItalianPlateNo2Expanded
+      fonts:
+        # Regular
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded.ttf
+          weight: 400
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Italic.ttf
+          weight: 400
+          style: italic
+        # Ultralight
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Ultralight.ttf
+          weight: 100
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Ultralight Italic.ttf
+          weight: 100
+          style: italic
+        # Extralight
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Extralight.ttf
+          weight: 200
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Extralight Italic.ttf
+          weight: 200
+          style: italic
+        # Light
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Light.ttf
+          weight: 300
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Light Italic.ttf
+          weight: 300
+          style: italic
+        # Medium
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Medium Italic.ttf
+          weight: 500
+          style: italic
+        # Demibold
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Demibold.ttf
+          weight: 600
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Demibold Italic.ttf
+          weight: 600
+          style: italic
+        # Bold
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Bold Italic.ttf
+          weight: 700
+          style: italic
+        # Extrabold
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Extrabold.ttf
+          weight: 800
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Extrabold Italic.ttf
+          weight: 800
+          style: italic
+        # Black
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Black.ttf
+          weight: 900
+        - asset: assets/fonts/Italian Plate No2 Expanded/Italian Plate No2 Expanded Black Italic.ttf
+          weight: 900
+          style: italic
+
+flutter_gen:
+  output: lib/generated/
+  integrations:
+    flutter_svg: true
